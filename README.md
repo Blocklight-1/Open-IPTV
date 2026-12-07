@@ -1,2 +1,2 @@
-# Open-IPTV-Archieves
+# Open-IPTV
 Mis archivos de la app
